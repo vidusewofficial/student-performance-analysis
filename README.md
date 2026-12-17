@@ -4,7 +4,7 @@ An analysis of 1,044 real student records, with an interactive dashboard that
 shows which factors are associated with final grades and which records may point
 to a need for academic support.
 
-**Live dashboard:** add your Streamlit link here
+**Live dashboard:** [vidusew-student-performanc.streamlit.app](https://vidusew-student-performanc.streamlit.app/)
 
 ![Dashboard](reports/dashboard.png)
 
@@ -65,7 +65,7 @@ Run the tests with `python -m pytest`.
 | `src/` | Reusable Python code |
 | `tests/` | Automatic checks |
 | `visualizations/` | Saved charts |
-| `reports/` | Project plan and screenshots |
+| `reports/` | Dashboard screenshot |
 | `app.py` | The Streamlit dashboard |
 
 ## Limits
